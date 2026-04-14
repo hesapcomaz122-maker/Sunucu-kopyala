@@ -1,0 +1,2 @@
+# Sunucu-kopyala
+Sunucu-kopyalama
